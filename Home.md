@@ -1,1 +1,1 @@
-Welcome to the libheif wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the libheif wiki!
